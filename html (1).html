@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Projet SIG - Webmapping</title>
+    <link rel="stylesheet" href="mise_en_page_css.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="top-header">
+        <h1>🌍 TD Projet SIG </h1>
+    </div>
+
+    <!-- MENU -->
+    <nav class="navbar">
+        <ul>
+            <li class="menu1">
+                <h4><a href="#carte1">Typologie</a></h4>
+            </li>
+            <li class="menu1">
+                <h4><a href="#carte2">Bâtiment</a></h4>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <h1>TD Introduction - Webmapping </h1>
+    <h2>Artificialisation des sols </h2>
+</section>
+
+<section class="bloc">
+    <h2>Contexte</h2>
+    <p>Ce webmapping propose une analyse de l’artificialisation des sols au sein de l’aire d’attraction de Vesoul, en mettant en évidence la répartition et les formes d’occupation anthropique de l’espace, telles que l’habitat, les infrastructures et les zones d’activités. </p>
+</section>
+
+<!-- ================= CARTE 1 ================= -->
+<section class="bloc carte" id="carte1">
+    <div class="text-carte">
+        
+        <!-- Texte à gauche -->
+        <div class="texte">
+            <h2>Typologie des surfaces </h2>
+            <p>Cette carte met en évidence la répartition des sols agricoles, naturels et artificialisés dans l’aire d’attraction de Vesoul. Les espaces agricoles occupent une part majoritaire du territoire (environ 686 584 ha), traduisant le caractère encore largement rural de la zone. Les milieux naturels (forêts, prairies, espaces semi-naturels) représentent également une proportion importante (environ 866 792 ha), notamment en périphérie. À l’inverse, les surfaces artificialisées restent minoritaires (environ 10 976), mais elles se concentrent autour du pôle urbain et le long des principaux axes de communication, révélant les dynamiques d’urbanisation et de pression sur les espaces ruraux. </p>
+        </div>
+
+        <!-- Carte à droite -->
+        <div class="carte-container">
+            <iframe src="qgis2web_typologie/index.html" class="mapframe"></iframe>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CARTE 2 ================= -->
+<section class="bloc carte" id="carte2">
+    <div class="text-carte">
+        
+        <!-- Carte à gauche -->
+        <div class="carte-container">
+            <iframe src="qgis2web_infrastructure/index.html" class="mapframe"></iframe>
+        </div>
+
+        <!-- Texte à droite -->
+        <div class="texte">
+            <h2>Type d'occupation du sol</h2>
+            <p>Cette carte met en évidence la répartition des différentes formes d’artificialisation dans l’aire d’attraction de Vesoul. L’habitat constitue la principale composante des surfaces artificialisées (environ 82,55 %), reflétant le poids de l’urbanisation résidentielle. Les infrastructures de transport occupent également une part significative (environ 1,14 %), structurant le territoire et reliant les différents espaces urbanisés. Enfin, les zones d’activités représentent une part plus limitée (environ 11,66 %), mais elles se concentrent autour des axes majeurs et en périphérie urbaine, traduisant les dynamiques économiques locales. </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= Conclusion ================= -->
+<section class="bloc carte">
+    <h2><em>Conclusion</em></h2>
+    <h4>En conclusion, ce webmapping met en évidence les dynamiques d’occupation du sol au sein de l’aire d’attraction de Vesoul. Il souligne la prédominance des espaces agricoles et naturels, tout en révélant une progression de l’artificialisation portée principalement par l’habitat, les infrastructures et les zones d’activités. Ces évolutions traduisent les effets de l’urbanisation et de l’étalement urbain, posant ainsi des enjeux importants en matière de gestion durable des territoires et de préservation des espaces non artificialisés. </h4>
+</section>
+
+<footer>
+    <p>© 2026 – TRIBOULET Assia</p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
